@@ -1,4 +1,4 @@
 gd:
-  godot godot/project.godot
+  godot-mono godot/project.godot
 
 
