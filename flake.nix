@@ -25,6 +25,7 @@
               godot_4-mono
               gdtoolkit_4
               omnisharp-roslyn
+              csharpier
             ];
           };
       }
