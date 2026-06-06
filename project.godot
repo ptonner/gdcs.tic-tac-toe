@@ -12,7 +12,7 @@ config_version=5
 
 config/name="tic-tac-toe"
 run/main_scene="uid://b4k2aaqyfqvyq"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.6", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
 [dotnet]
